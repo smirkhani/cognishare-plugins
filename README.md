@@ -2,7 +2,7 @@
 
 Plugins from [Thought Graph](https://thoughtgraph.ai) for [CogniShare](https://cognishare.thoughtgraph.ai).
 
-## eval-feedback (v0.3.0)
+## eval-feedback (v0.4.0)
 
 Tell Claude when an answer missed or nailed it, without leaving the chat. Feedback goes to your
 team's CogniShare project, where reviewers turn it into test cases.

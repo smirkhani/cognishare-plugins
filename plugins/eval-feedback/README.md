@@ -28,11 +28,13 @@ that fixes 5 misses and quietly breaks 10 good behaviors looks like progress.
 ## How it connects
 
 The plugin includes the **CogniShare connector** (`.mcp.json`). The first time someone uses it,
-Claude asks them to connect and sign in to CogniShare (Google or email). Its tools:
+Claude asks them to connect and sign in to CogniShare (Google or email); new people create their
+account in that same step. Its tools:
 
 | Tool | Used by | Does |
 |---|---|---|
 | `whoami`, `list_projects` | both | who is signed in; their projects, roles and project setup |
+| `create_project`, `browse_projects`, `request_access` | /feedback | new people: start their own project, or find a listed project and ask to join as contributor or reviewer |
 | `submit_feedback` | /feedback | files one miss or nailed; returns the `FB-…` id |
 | `list_feedback`, `get_feedback` | review | reads feedback, with filters |
 | `update_feedback` | review | reviewer write-back: status, root cause, notes, duplicates, conflicts |

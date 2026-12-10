@@ -28,8 +28,9 @@ Read `CONFIG.md` at the plugin root (two levels up from this skill's folder) and
 
 Check that the **CogniShare** connector's tools are available (`list_projects`,
 `submit_feedback`). If they aren't, or a call says the user must sign in, tell the user to
-connect CogniShare and sign in, then continue. If they can't connect now, use the fallback in
-step 7.
+connect CogniShare and sign in, then continue. Connecting opens the CogniShare sign-in page, where
+new people create an account (Google, or email and password) in the same step; they don't need
+to sign up anywhere first. If they can't connect now, use the fallback in step 7.
 
 ## 2. Pick the project
 
@@ -39,8 +40,20 @@ Call `list_projects`.
 - If they belong to several: use the project the user named, else the one already used for
   feedback in this conversation, else `DEFAULT_PROJECT` from CONFIG.md if it matches a project
   name. Otherwise ask which project, listing the names.
-- If they belong to none, say an owner must invite them in CogniShare, and use the fallback in
-  step 7.
+- If they belong to none, they're new. Hold on to the feedback, briefly explain the two roles
+  (a **contributor** flags answers as Miss or Nailed; a **reviewer** checks that feedback and
+  turns it into test cases), and offer:
+  1. **Start their own project** (simplest): `create_project` named "<their first name>'s
+     feedback" unless they give another name. They become its owner, so they can also review.
+  2. **Join a team's project:** call `browse_projects`, show the names and descriptions, and
+     `request_access` for the one they pick: role `contributor`, or `reviewer` with a short note
+     on their expertise. The owners approve it in CogniShare; until then, file this feedback
+     with option 1 or the fallback in step 7.
+  If they say they were invited by email, call `list_projects` again (signing in claims the
+  invitation).
+
+To become a reviewer in a project where they're a contributor, use `request_access` with role
+`reviewer` and a note on their expertise.
 
 Keep the project's `skills`, `knowledge` and `connectors` for filling `area` and
 `sources_used`, and its `mask_personal_data` for step 6.
