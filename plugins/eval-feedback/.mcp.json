@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cognishare": {
+      "type": "http",
+      "url": "https://cognishare-api.thoughtgraph.ai/mcp"
+    }
+  }
+}

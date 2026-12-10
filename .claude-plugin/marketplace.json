@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "cognishare",
+  "description": "CogniShare plugins for Claude, from Thought Graph",
+  "owner": {
+    "name": "Thought Graph",
+    "url": "https://thoughtgraph.ai"
+  },
+  "plugins": [
+    {
+      "name": "eval-feedback",
+      "source": "./plugins/eval-feedback",
+      "description": "Flag Claude answers as a Miss or Nailed it from the chat; feedback goes to your CogniShare project and becomes test cases.",
+      "category": "productivity",
+      "tags": [
+        "feedback",
+        "evals",
+        "quality",
+        "cognishare"
+      ]
+    }
+  ]
+}
