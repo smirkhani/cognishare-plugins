@@ -25,7 +25,7 @@ Read `CONFIG.md` at the plugin root (two levels up) and `../feedback/references/
 Use the **CogniShare** connector. If its tools aren't available, tell the user to connect
 CogniShare and sign in; this skill doesn't work from the fallback sheet.
 
-Call `list_projects` and pick the project as the feedback skill does (the one named, the only
+Call `list_projects` and pick the project as the /cognishare skill does (the one named, the only
 one, `DEFAULT_PROJECT`, or ask). Reviewing needs the `reviewer` or `owner` role in that
 project; if the user is a `contributor`, say an owner must give them the reviewer role, and
 stop. Keep the project's `skills`, `knowledge` and `connectors`: they tell you which part of the

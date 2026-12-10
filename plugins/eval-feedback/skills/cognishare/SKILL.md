@@ -1,14 +1,15 @@
 ---
-name: feedback
+name: cognishare
 description: >
   This skill should be used when the user wants to give feedback on one of Claude's answers so
-  their team can improve or protect it. Use it for bad answers ("/feedback", "/feedback miss",
+  their team can improve or protect it. Use it for bad answers ("/cognishare", "/cognishare miss",
   "that was wrong, log it", "flag this", "report this answer") and for great answers
-  ("/feedback nailed", "that was perfect, save it", "log this as a good example", "this is
+  ("/cognishare nailed", "that was perfect, save it", "log this as a good example", "this is
   exactly right, keep it this way"). It captures the exchange plus the user's correction or
-  praise and files it in CogniShare, the team's shared store of eval feedback.
+  praise and files it in CogniShare, the team's shared store of eval feedback. (Claude's own
+  /feedback command sends feedback to Anthropic instead; this skill is /cognishare.)
 metadata:
-  version: "0.3.0"
+  version: "0.5.0"
 ---
 
 # Give feedback on an answer (miss or nailed)
@@ -60,7 +61,7 @@ Keep the project's `skills`, `knowledge` and `connectors` for filling `area` and
 
 ## 3. Ask: miss or nailed?
 
-If the user already said which one (`/feedback miss`, `/feedback nailed`, "that was wrong",
+If the user already said which one (`/cognishare miss`, `/cognishare nailed`, "that was wrong",
 "that was perfect"), use it. Otherwise, ask with a short multiple-choice question when an
 ask-the-user tool is available, or in plain text if not:
 

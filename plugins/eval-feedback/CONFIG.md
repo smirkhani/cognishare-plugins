@@ -12,7 +12,7 @@ DEFAULT_PROJECT:
 # list_projects); masking happens if either says yes.
 MASK_PERSONAL_DATA: yes
 
-# Fallback only: when the CogniShare connector is unavailable, the feedback skill can append
+# Fallback only: when the CogniShare connector is unavailable, the /cognishare skill can append
 # to this Google Sheet instead (same columns as references/feedback-schema.md, tab SHEET_TAB).
 # Leave blank to fall back to a tab-separated line the user can paste later.
 FALLBACK_SHEET_URL:

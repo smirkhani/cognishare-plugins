@@ -1,7 +1,7 @@
 {
   "name": "eval-feedback",
-  "version": "0.4.0",
-  "description": "Lets team members give /feedback on Claude answers (miss or nailed) into CogniShare, shared across projects and people, then reviews it to recommend fixes, protect good behavior, export eval cases and tell reporters what happened.",
+  "version": "0.5.0",
+  "description": "Lets team members flag Claude answers with /cognishare (miss or nailed) into CogniShare, shared across projects and people, then reviews it to recommend fixes, protect good behavior, export eval cases and tell reporters what happened.",
   "author": {
     "name": "CogniShare"
   },

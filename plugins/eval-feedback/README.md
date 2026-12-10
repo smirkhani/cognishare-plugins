@@ -6,11 +6,11 @@ every project and every person: projects, members and roles live in CogniShare.
 
 ## Commands
 
-- **`/feedback`**: type this after any answer. Claude asks whether it was a **miss** (wrong or
+- **`/cognishare`**: type this after any answer (not `/feedback`, which is Claude's own command and goes to Anthropic). Claude asks whether it was a **miss** (wrong or
   unhelpful) or **nailed** (great, keep it this way), then what should have happened or what
   was great. It copies the exchange exactly, masks personal data, and files it to your
   CogniShare project. CogniShare records who filed it from their sign-in.
-  Shortcuts: `/feedback miss …` or `/feedback nailed …`.
+  Shortcuts: `/cognishare miss …` or `/cognishare nailed …`.
 - **`/review-eval-feedback`**: a project reviewer or owner runs this regularly, for example
   weekly. Claude:
   - diagnoses each miss (skill instructions, knowledge/RAG gaps, retrieval, connectors, model
@@ -34,8 +34,8 @@ account in that same step. Its tools:
 | Tool | Used by | Does |
 |---|---|---|
 | `whoami`, `list_projects` | both | who is signed in; their projects, roles and project setup |
-| `create_project`, `browse_projects`, `request_access` | /feedback | new people: start their own project, or find a listed project and ask to join as contributor or reviewer |
-| `submit_feedback` | /feedback | files one miss or nailed; returns the `FB-…` id |
+| `create_project`, `browse_projects`, `request_access` | /cognishare | new people: start their own project, or find a listed project and ask to join as contributor or reviewer |
+| `submit_feedback` | /cognishare | files one miss or nailed; returns the `FB-…` id |
 | `list_feedback`, `get_feedback` | review | reads feedback, with filters |
 | `update_feedback` | review | reviewer write-back: status, root cause, notes, duplicates, conflicts |
 | `export_eval_set`, `list_cases` | review | builds the versioned eval set and CSV; lists cases for re-tests |
