@@ -10,6 +10,7 @@
     {
       "name": "eval-feedback",
       "source": "./plugins/eval-feedback",
+      "version": "0.5.0",
       "description": "Flag Claude answers as a Miss or Nailed it from the chat; feedback goes to your CogniShare project and becomes test cases.",
       "category": "productivity",
       "tags": [
